@@ -1,0 +1,17 @@
+{
+  "name": "Eivindland",
+  "short_name": "Eivindland",
+  "description": "3D-kart over Sunnfjord og Nordfjord fra 1:250 000 og inn til 1:250, med egne steder, satellittfoto, bergarter og Norgeskart.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#2c2f32",
+  "theme_color": "#2c2f32",
+  "icons": [
+    { "src": "ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "ikon-maskert-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
